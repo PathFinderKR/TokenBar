@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Resources/AppIcon.png" width="128" alt="TokenBar icon">
+  <img src="docs/icon.png" width="128" alt="TokenBar icon">
 </p>
 
 <h1 align="center">TokenBar</h1>
@@ -109,7 +109,7 @@ To keep the app but stop it opening at login, turn it off in **System Settings >
 
 ## Build from source
 
-With Xcode installed:
+With Xcode 26 or later installed:
 
 ```sh
 git clone https://github.com/PathFinderKR/TokenBar.git
