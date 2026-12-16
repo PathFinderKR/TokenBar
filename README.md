@@ -117,7 +117,7 @@ cd TokenBar
 scripts/build-dmg.sh
 ```
 
-This creates `build/TokenBar.dmg`. GitHub Actions runs the same script on every push. Pushing a tag such as `v1.0.1` publishes a release.
+This creates `build/TokenBar.dmg`. GitHub Actions runs the same script on every push. To publish a version, create a release with a new tag such as `v1.0.1`; the DMG is attached when the build finishes.
 
 ## License
 
